@@ -1,6 +1,6 @@
 **NOMBRE DE LA EMPRESA:** Fumigaciones Franjazul
 
-DIRECCIÓN: Relacione la dirección, barrio y teléfono de la Empresa a la cual le va a desarrollar el software.
+DIRECCIÓN: N/A
 
 CONTACTO: Isabel Cárdenas
 
