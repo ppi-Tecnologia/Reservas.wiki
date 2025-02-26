@@ -1,9 +1,6 @@
 **NOMBRE DE LA EMPRESA:** Fumigaciones Franjazul
-
 DIRECCIÓN: Relacione la dirección, barrio y teléfono de la Empresa a la cual le va a desarrollar el software.
-
 CONTACTO: Isabel Cárdenas
- 
 Cel: 3165890678 barrio las palmas
 
 **DESCRIPCIÓN DEL PROBLEMA INTERÉS O NECESIDAD – PIN.**  Fumigaciones Franjazul es una empresa especializada en el control de plagas que ofrece soluciones efectivas para hogares y empresas. Sin embargo, enfrenta dificultades en la optimización de sus procesos operativos, la administración de citas, la trazabilidad de los servicios realizados y el acceso rápido al historial de clientes y tratamientos aplicados. Esto se debe a que el proceso operativo es manual, tanto la asignación de citas como la documentación de la trazabilidad de los mismos.
